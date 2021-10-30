@@ -1,1 +1,1 @@
-Welcome to the ProgrammerInternship wiki!
+check `Penugasan` on the right menu
